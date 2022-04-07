@@ -1,4 +1,4 @@
-If your vscode version was updated and then the extension `vsc-serialport-helper` was not work. You can rebuild the Serial Port Node to make it work.
+If your vscode version was updated and then the extension `vsc-serialport-helper` was not work. You can rebuild the Serial Port Node module to make it work.
 
 1. Install Node. https://nodejs.org/ Install the Last LTS version.
 2. Install node-gyp. https://github.com/nodejs/node-gyp#installation For the different OS, you must install the other tool first.
